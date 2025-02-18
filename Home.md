@@ -1,8 +1,4 @@
----
-title: ジャグリングドーナツ web係 業務マニュアル
-author: enklht
----
-
+# Juggling Donuts ホームページマニュアル
 
 ## 準備
 
