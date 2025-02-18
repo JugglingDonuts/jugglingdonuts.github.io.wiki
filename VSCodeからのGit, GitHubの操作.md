@@ -1,5 +1,3 @@
-# VSCodeからのGit, GitHubの操作
-
 ## git pull
 
 ## git commit
